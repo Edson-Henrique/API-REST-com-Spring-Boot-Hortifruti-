@@ -1,0 +1,1 @@
+Trata-se de uma API REST desenvolvida com Spring Boot, jQuery, AJAX e Bootstrap. O sistema simula o funcionamento de um hortifruti e permite realizar operações de CRUD para alimentos, funcionários e fornecedores. O projeto é estruturado como um projeto Maven e segue a arquitetura de software em camadas (modelo em camadas).
